@@ -1,33 +1,33 @@
-## 🎃 Hyperskill Halloween 2025 — Algoritmos en la Mansión del Misterio
+## 🎃 Hyperskill Halloween 2025 — Algorithms in the Mansion of Mystery
 
-Bienvenido a este repositorio de acertijos de programación con temática de Halloween, parte de la serie especial de **Hyperskill 2025**. Aquí te encontrarás en una noche tormentosa, atrapado en una vieja mansión llena de secretos, donde cada ejercicio es un reto algorítmico que te acerca a resolver el misterio… o a sobrevivirlo.
+Welcome to this repository of Halloween-themed programming puzzles, part of the special **Hyperskill 2025** series. Here you will find yourself on a stormy night, trapped in an old mansion full of secrets, where each exercise is an algorithmic challenge that brings you closer to solving the mystery… or surviving it.
 
-### 👻 ¿De qué trata?
+### 👻 What is this about?
 
-Cada carpeta contiene un ejercicio ambientado en una historia de horror interactiva. Como protagonista, deberás usar tus habilidades de programación para:
+Each folder contains an exercise set inside an interactive horror story. As the protagonist, you must use your programming skills to:
 
-- Descifrar códigos ocultos
-- Sintonizar señales misteriosas
-- Interpretar mensajes crípticos
-- Y mucho más...
+- Decipher hidden codes
+- Tune into mysterious signals
+- Interpret cryptic messages
+- And much more...
 
-Es como revivir aquellos juegos de texto clásicos, pero con un toque moderno y educativo.
+It’s like revisiting those classic text-based games, but with a modern, educational twist.
 
-### 🧪 Estructura del repositorio
+### 🧪 Repository structure
 
-Cada ejercicio incluye:
+Each exercise includes:
 
-- `*.md`: Enunciado del problema con narrativa temática
-- `*.txt`: Datos de entrada para resolver el reto
-- `*.py`: Solución en Python
+- `*.md`: Problem statement with thematic narrative
+- `*.txt`: Input data for the challenge
+- `*.py`: Python solution
 
-### ✨ ¿Por qué este proyecto?
+### ✨ Why this project?
 
-> *"Me pareció divertido cómo se cuenta la historia y me recuerda a los juegos basados en texto que jugaba cuando era más pequeño. Espero disfruten resolviéndolos tanto como yo."*
+> *"I found the storytelling fun and it reminded me of the text-based games I used to play as a kid. I hope you enjoy solving them as much as I did."*
 
-Este repositorio es tanto una práctica personal como una forma de compartir el lado lúdico de la programación. ¡Siente el misterio, resuelve los acertijos y mejora tus habilidades!
+This repository is both a personal practice space and a way to share the playful side of programming. Feel the mystery, solve the puzzles, and improve your skills.
 
-### 📚 Ejercicios resueltos
+### 📚 Solved exercises
 
 - [Part 1: The Wrong (re)Turn](./01-The_Wrong_reTurn/The%20Wrong%20(re)Turn-53135.md)
 - [Part 2: The White Noise](./02-The_White_Noise/The_White_Noise-53136.md)
