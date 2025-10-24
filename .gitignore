@@ -1,0 +1,16 @@
+# VS Code settings
+*.code-workspace
+.vscode/
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
