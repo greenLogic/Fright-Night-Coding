@@ -26,3 +26,9 @@ Cada ejercicio incluye:
 > *"Me pareció divertido cómo se cuenta la historia y me recuerda a los juegos basados en texto que jugaba cuando era más pequeño. Espero disfruten resolviéndolos tanto como yo."*
 
 Este repositorio es tanto una práctica personal como una forma de compartir el lado lúdico de la programación. ¡Siente el misterio, resuelve los acertijos y mejora tus habilidades!
+
+### 📚 Ejercicios resueltos
+
+- [Part 1: The Wrong (re)Turn](./01-The_Wrong_reTurn/The%20Wrong%20(re)Turn-53135.md)
+- [Part 2: The White Noise](./02-The_White_Noise/The_White_Noise-53136.md)
+- [Part 3: The Game Begins](./03-The_Game_Begins/The_Game_Begins-53137.md)
