@@ -6,8 +6,11 @@ with open(
 ) as file:
     raw = file.read()
     for line in raw.split("\n"):
-        parts = list(line.strip().split(","))
-        instructions.append(parts)
+        # Normalizing and removing empty tokens
+        instruction = [
+            tok.strip().upper() for tok in line.split(",") if tok.strip() != ""
+        ]
+        instructions.append(instruction)
 
 # Keymap positions with coordinates
 positions = {
@@ -32,14 +35,8 @@ positions = {
 # Coordinate deltas for each direction
 directions = {"UP": (-1, 0), "DOWN": (1, 0), "LEFT": (0, -1), "RIGHT": (0, 1)}
 
-
-# Return the letter for a given coordinate
-def get_letter_from_position(pos):
-    for letter, coords in positions.items():
-        if coords == pos:
-            return letter
-    return None
-
+# Lookup table to achieve O(1) on the search
+coords_to_letter = {coords: letter for letter, coords in positions.items()}
 
 code = []
 
@@ -58,7 +55,7 @@ for instruction in instructions:
             x = new_x
             y = new_y
     # Append the final letter for this instruction
-    letter = get_letter_from_position((x, y))
+    letter = coords_to_letter[(x, y)]
     code.append(letter)
 
 print("".join(code))
