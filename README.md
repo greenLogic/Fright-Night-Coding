@@ -33,3 +33,4 @@ This repository is both a personal practice space and a way to share the playful
 - [Part 2: The White Noise](./02-The_White_Noise/The_White_Noise-53136.md)
 - [Part 3: The Game Begins](./03-The_Game_Begins/The_Game_Begins-53137.md)
 - [Part 6: Let's do the... Runtime Warp again??](./06-Let's_do_the_Runtime_Warp_again/Let%27s%20do%20the%20Runtime%20Warp%20again-53140.md)
+- [Part 7: The Phone Call](./07-The_Phone_Call/The_Phone_Call-53141.md)
