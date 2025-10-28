@@ -32,3 +32,4 @@ Este repositorio es tanto una práctica personal como una forma de compartir el 
 - [Part 1: The Wrong (re)Turn](./01-The_Wrong_reTurn/The%20Wrong%20(re)Turn-53135.md)
 - [Part 2: The White Noise](./02-The_White_Noise/The_White_Noise-53136.md)
 - [Part 3: The Game Begins](./03-The_Game_Begins/The_Game_Begins-53137.md)
+- [Part 6: Let's do the... Runtime Warp again??](./06-Let's_do_the_Runtime_Warp_again/Let%27s%20do%20the%20Runtime%20Warp%20again-53140.md)
