@@ -32,5 +32,7 @@ Este repositorio es tanto una práctica personal como una forma de compartir el 
 - [Part 1: The Wrong (re)Turn](./01-The_Wrong_reTurn/The%20Wrong%20(re)Turn-53135.md)
 - [Part 2: The White Noise](./02-The_White_Noise/The_White_Noise-53136.md)
 - [Part 3: The Game Begins](./03-The_Game_Begins/The_Game_Begins-53137.md)
+- [Part 4: The Kitchen Secret](./04-The_Kitchen_Secret/The_Kitchen_Secret-53138.md)
+- [Part 5: The Piano Puzzle](./05-The_Piano_Puzzle/The_Piano_Puzzle-53139.md)
 - [Part 6: Let's do the... Runtime Warp again??](./06-Let's_do_the_Runtime_Warp_again/Let%27s%20do%20the%20Runtime%20Warp%20again-53140.md)
 - [Part 7: The Phone Call](./07-The_Phone_Call/The_Phone_Call-53141.md)
