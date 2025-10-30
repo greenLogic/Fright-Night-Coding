@@ -34,7 +34,7 @@ Este repositorio es tanto una práctica personal como una forma de compartir el 
 - [Part 3: The Game Begins](./03-The_Game_Begins/The_Game_Begins-53137.md)
 - [Part 4: The Kitchen Secret](./04-The_Kitchen_Secret/The_Kitchen_Secret-53138.md)
 - [Part 5: The Piano Puzzle](./05-The_Piano_Puzzle/The_Piano_Puzzle-53139.md)
-- [Part 6: Let's do the... Runtime Warp again??](./06-Let's_do_the_Runtime_Warp_again/Let%27s%20do%20the%20Runtime%20Warp%20again-53140.md)
+- [Part 6: Let's do the... Runtime Warp again??](06-Lets_do_the_Runtime_Warp_again/Lets_do_the_Runtime_Warp_again-53140.md)
 - [Part 7: The Phone Call](./07-The_Phone_Call/The_Phone_Call-53141.md)
 - [Part 8: The Eldrich Horror](./08-The_Eldrich_Horror/The_Eldrich_Horror-53142.md)
 - [Part 9: You Can (not) Escape](./09-You_Can_(not)_Escape/You_Can_(not)_Escape-53143.md)

@@ -5,7 +5,7 @@ If you've missed previous parts of the story, you can solve them here:
 [Part 1: The Wrong (re)Turn](../01-The_Wrong_reTurn/The%20Wrong%20(re)Turn-53135.md), [Part 2: The White Noise](../02-The_White_Noise/The_White_Noise-53136.md),
  [Part 3: The Game Begins](../03-The_Game_Begins/The_Game_Begins-53137.md),
  [Part 4: The Kitchen Secret](../04-The_Kitchen_Secret/The_Kitchen_Secret-53138.md),
-  [Part 5: The Piano Puzzle](../05-The_Piano_Puzzle/The_Piano_Puzzle-53139.md), [Part 6: Let's do the... Runtime Warp again??](../06-Let's_do_the_Runtime_Warp_again/Let%27s%20do%20the%20Runtime%20Warp%20again-53140.md)
+  [Part 5: The Piano Puzzle](../05-The_Piano_Puzzle/The_Piano_Puzzle-53139.md), [Part 6: Let's do the... Runtime Warp again??](../06-Lets_do_the_Runtime_Warp_again/Lets_do_the_Runtime_Warp_again-53140.md)
 
 A series of pops, fizzles and crackles in the air ended in a blinding light from which you instinctively shielded your eyes. Still not seeing anything, you felt a heavy hand on your shoulder.
 

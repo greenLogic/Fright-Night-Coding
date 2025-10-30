@@ -9,7 +9,7 @@ def euclidean_higher_distances(p, q):
 
 
 with open(
-    "06-Let's_do_the_Runtime_Warp_again/hyperskill-dataset-117430512.txt",
+    "06-Lets_do_the_Runtime_Warp_again/hyperskill-dataset-117430512.txt",
     "r",
 ) as file:
     for line in file:
