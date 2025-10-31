@@ -39,3 +39,13 @@ This repository is both a personal practice space and a way to share the playful
 - [Part 8: The Eldrich Horror](./08-The_Eldrich_Horror/The_Eldrich_Horror-53142.md)
 - [Part 9: You Can (not) Escape](./09-You_Can_(not)_Escape/You_Can_(not)_Escape-53143.md)
 - [Part 10: The Good(?) Ending](./10-The_Good_Ending/The_Good_Ending-53144.md)
+
+### License
+
+This project is licensed under the MIT License — see the [LICENSE](./LICENSE) file for details.
+
+⚠️ Some files contain content originally from Hyperskill, used for educational purposes only. All rights belong to JetBrains/Hyperskill.
+
+### Attribution
+
+This repository contains exercise inputs and instructions originally provided by [Hyperskill](https://hyperskill.org), a learning platform by JetBrains. These materials are used here for educational purposes only and remain the intellectual property of their original authors.
