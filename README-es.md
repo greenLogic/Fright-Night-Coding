@@ -38,3 +38,4 @@ Este repositorio es tanto una práctica personal como una forma de compartir el 
 - [Part 7: The Phone Call](./07-The_Phone_Call/The_Phone_Call-53141.md)
 - [Part 8: The Eldrich Horror](./08-The_Eldrich_Horror/The_Eldrich_Horror-53142.md)
 - [Part 9: You Can (not) Escape](./09-You_Can_(not)_Escape/You_Can_(not)_Escape-53143.md)
+- [Part 10: The Good(?) Ending](./10-The_Good_Ending/The_Good_Ending-53144.md)
