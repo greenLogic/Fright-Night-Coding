@@ -1,3 +1,4 @@
+> 📚 This file contains content originally from Hyperskill, used for educational purposes only. All rights belong to JetBrains/Hyperskill.
 
 # You Can (not) Escape
 

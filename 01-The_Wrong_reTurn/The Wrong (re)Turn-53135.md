@@ -1,3 +1,5 @@
+> 📚 This file contains content originally from Hyperskill, used for educational purposes only. All rights belong to JetBrains/Hyperskill.
+
 # The Wrong (re)Turn
 
 It was a perfectly miserable autumn day: rain, gray skies, and your boss’s reluctant blessing to “enjoy” two whole vacation days. Not enough for the beach, but enough to visit your old uncle. He lives in the middle of nowhere and you've been too busy to even make a birthday call.

@@ -1,3 +1,5 @@
+> 📚 This file contains content originally from Hyperskill, used for educational purposes only. All rights belong to JetBrains/Hyperskill.
+
 # The White Noise
 
 If you've missed previous part of the story, you can solve it here:

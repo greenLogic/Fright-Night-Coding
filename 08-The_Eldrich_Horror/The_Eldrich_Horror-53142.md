@@ -1,3 +1,5 @@
+> 📚 This file contains content originally from Hyperskill, used for educational purposes only. All rights belong to JetBrains/Hyperskill.
+
 # The Eldritch Horror
 
 If you've missed previous parts of the story, you can solve them here:
