@@ -1,40 +1,33 @@
+from collections import Counter
+
 # Read the final puzzle
 # Each line is stripped of whitespace and converted into a list of characters
 # The result is a 2D grid of letters
 with open("10-The_Good_Ending/hyperskill-dataset-117527219.txt", "r") as file:
     puzzle = [list(line.strip()) for line in file]
 
-# Create lists to hold the left and right halves of each row
-left = []
-right = []
-
 # Split each row into left and right halves
-for row in puzzle:
-    left.append(row[:8])
-    right.append(row[8:])
+left = [row[:8] for row in puzzle]
+right = [row[8:] for row in puzzle]
 
-# For each side, collect characters that appear only on one side and not on the other
-# ⚠️ Assumes each unmatched character appears exactly once on its side
-result_left = [
-    character
-    for left_row, right_row in zip(left, right)
-    for character in left_row
-    if character not in right_row
-]
-
-result_right = [
-    character
-    for left_row, right_row in zip(left, right)
-    for character in right_row
-    if character not in left_row
-]
-
-# Build the final secret message by pairing unmatched characters from each side
+# Initialize list to store the final decoded message
 secret_message = []
 
-# Combine each unmatched pair and append to the final message
-for pair in zip(result_left, result_right):
-    secret_message.append("".join(pair))
+# For each row, count character frequencies and find the unmatched character on each side
+for l_row, r_row in zip(left, right):
+    l_counter = Counter(l_row)
+    r_counter = Counter(r_row)
+
+    # Filter characters that appear only once and are not present on the opposite side
+    l_unique = [
+        char for char, count in l_counter.items() if count == 1 and char not in r_row
+    ]
+    r_unique = [
+        char for char, count in r_counter.items() if count == 1 and char not in l_row
+    ]
+
+    # Append the unmatched pair to the final message
+    secret_message.append(l_unique[0] + r_unique[0])
 
 # Output the decoded message
 print("".join(secret_message))
